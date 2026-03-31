@@ -1,0 +1,23 @@
+{
+  "patientModule": {
+    "patientId": "PAT-TEST-01",
+    "patientName": "Test^Patient",
+    "patientBirthDate": "19900101",
+    "patientSex": "M"
+  },
+  "studyModule": {
+    "studyInstanceUid": "1.2.3.4.5.TEST",
+    "studyDescription": "CT Test Study",
+    "studyDate": "20240101",
+    "accessionNumber": "ACC-TEST-001",
+    "modality": "CT",
+    "seriesInstanceUid": "1.2.3.4.5.TEST.S1",
+    "seriesNumber": 1
+  },
+  "imageModule": {
+    "rows": 512,
+    "columns": 512,
+    "pixelSpacing": 0.68,
+    "transferSyntaxUid": "1.2.840.10008.1.2.1"
+  }
+}

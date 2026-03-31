@@ -1,0 +1,14 @@
+{
+  "patientModule": {
+    "patientName": "Missing^Id",
+    "patientBirthDate": "19900101"
+  },
+  "studyModule": {
+    "studyInstanceUid": "1.2.3.4.5",
+    "modality": "CT"
+  },
+  "imageModule": {
+    "rows": 512,
+    "columns": 512
+  }
+}

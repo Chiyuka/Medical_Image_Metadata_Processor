@@ -1,0 +1,23 @@
+{
+  "patientModule": {
+    "patientId": "PAT-002-MRI",
+    "patientName": "Nagy^Eva",
+    "patientBirthDate": "19920607",
+    "patientSex": "F"
+  },
+  "studyModule": {
+    "studyInstanceUid": "1.2.826.0.1.3680043.8.498.10000002",
+    "studyDescription": "MRI Brain without contrast",
+    "studyDate": "20240118",
+    "accessionNumber": "ACC-2024-002",
+    "modality": "MRI",
+    "seriesInstanceUid": "1.2.826.0.1.3680043.8.498.20000002",
+    "seriesNumber": 2
+  },
+  "imageModule": {
+    "rows": 256,
+    "columns": 256,
+    "pixelSpacing": 0.94,
+    "transferSyntaxUid": "1.2.840.10008.1.2.1"
+  }
+}

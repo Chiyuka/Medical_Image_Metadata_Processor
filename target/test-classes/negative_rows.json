@@ -1,0 +1,14 @@
+{
+  "patientModule": {
+    "patientId": "PAT-BAD-01",
+    "patientName": "Bad^Dimensions"
+  },
+  "studyModule": {
+    "studyInstanceUid": "1.2.3.4.5",
+    "modality": "CT"
+  },
+  "imageModule": {
+    "rows": -1,
+    "columns": 512
+  }
+}

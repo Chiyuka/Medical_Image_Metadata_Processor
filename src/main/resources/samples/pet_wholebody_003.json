@@ -1,0 +1,23 @@
+{
+  "patientModule": {
+    "patientId": "PAT-003-PET",
+    "patientName": "Horvath^Peter",
+    "patientBirthDate": "19651122",
+    "patientSex": "M"
+  },
+  "studyModule": {
+    "studyInstanceUid": "1.2.826.0.1.3680043.8.498.10000003",
+    "studyDescription": "PET Whole Body FDG",
+    "studyDate": "20240120",
+    "accessionNumber": "ACC-2024-003",
+    "modality": "PET",
+    "seriesInstanceUid": "1.2.826.0.1.3680043.8.498.20000003",
+    "seriesNumber": 1
+  },
+  "imageModule": {
+    "rows": 200,
+    "columns": 200,
+    "pixelSpacing": 3.27,
+    "transferSyntaxUid": "1.2.840.10008.1.2.1"
+  }
+}

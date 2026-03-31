@@ -1,0 +1,23 @@
+{
+  "patientModule": {
+    "patientId": "PAT-001-CT",
+    "patientName": "Kovacs^Istvan",
+    "patientBirthDate": "19780315",
+    "patientSex": "M"
+  },
+  "studyModule": {
+    "studyInstanceUid": "1.2.826.0.1.3680043.8.498.10000001",
+    "studyDescription": "CT Chest with contrast",
+    "studyDate": "20240115",
+    "accessionNumber": "ACC-2024-001",
+    "modality": "CT",
+    "seriesInstanceUid": "1.2.826.0.1.3680043.8.498.20000001",
+    "seriesNumber": 1
+  },
+  "imageModule": {
+    "rows": 512,
+    "columns": 512,
+    "pixelSpacing": 0.68,
+    "transferSyntaxUid": "1.2.840.10008.1.2.4.70"
+  }
+}
